@@ -1,5 +1,7 @@
 # Special Event Operations — Pedder local source package
 
+> **Teams test copy:** this repository is a test copy of production for Microsoft Teams sign-in and the ArcGIS component migration. See [TEAMS_DEPLOYMENT.md](TEAMS_DEPLOYMENT.md).
+
 This folder contains the deployed Special Events Audit solution source and its reproducible provisioning specifications. Portal IDs and remaining manual deployment steps are recorded in `deployment.json`.
 
 ## Actual ArcGIS resources

@@ -1,0 +1,50 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.25/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.25",
+  "version": "1.0.0",
+  "id": "751134a0-652b-4388-abeb-ca5502f4b12b",
+  "developer": {
+    "name": "Jon Pedder",
+    "websiteUrl": "https://developers.arcgis.com/",
+    "privacyUrl": "https://jonpedder.github.io/special-event-monitoring-teams-test/teams-privacy.html",
+    "termsOfUseUrl": "https://jonpedder.github.io/special-event-monitoring-teams-test/teams-terms.html"
+  },
+  "name": {
+    "short": "Special Event Ops Test",
+    "full": "Special Event Operations Teams Test"
+  },
+  "description": {
+    "short": "Special Event Ops Test for Microsoft Teams.",
+    "full": "An isolated Microsoft Teams test copy of Special Event Operations for special-event asset movement auditing and after-action review. Signs in with ArcGIS once and keeps the session for up to 12 hours."
+  },
+  "icons": {
+    "outline": "outline.png",
+    "color": "color.png"
+  },
+  "accentColor": "#003B5C",
+  "staticTabs": [
+    {
+      "entityId": "special-event-monitoring-test",
+      "name": "Special Event Ops Test",
+      "contentUrl": "https://jonpedder.github.io/special-event-monitoring-teams-test/teams-host.html",
+      "websiteUrl": "https://jonpedder.github.io/special-event-monitoring-teams-test/index.html",
+      "scopes": [
+        "personal"
+      ]
+    }
+  ],
+  "configurableTabs": [
+    {
+      "configurationUrl": "https://jonpedder.github.io/special-event-monitoring-teams-test/teams-config.html",
+      "canUpdateConfiguration": false,
+      "scopes": [
+        "team"
+      ]
+    }
+  ],
+  "validDomains": [
+    "jonpedder.github.io",
+    "publicsafety.maps.arcgis.com"
+  ],
+  "supportsChannelFeatures": "tier1"
+}

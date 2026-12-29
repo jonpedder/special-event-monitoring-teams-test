@@ -1,7 +1,7 @@
 {
   "portalUrl": "https://publicsafety.maps.arcgis.com",
-  "oauthAppId": "2eURPxapfMdaZiS7",
-  "oauthPopupCallbackUrl": "https://jonpedder.github.io/special-event-monitoring/oauth-callback.html",
+  "oauthAppId": "G0v7gtANMj18q3sy",
+  "oauthPopupCallbackUrl": "https://jonpedder.github.io/special-event-monitoring-teams-test/oauth-callback.html",
   "webMapItemId": "6d26cea81f8e4568aa505920f06e5291",
   "source": {
     "itemId": "53d7f0d643a14d1a8de20ca6e687f21a",
